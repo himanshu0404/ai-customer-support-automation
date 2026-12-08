@@ -2,6 +2,16 @@
 
 A portfolio-ready starter for an AI customer support, sales and lead-generation assistant.
 
+## Live Demo
+
+Try the application: [AI Customer Support Automation](https://ai-customer-support-automation-xccm.onrender.com/#features)
+
+### Screenshot
+
+<!-- Add the provided screenshot to the repository (for example, as `docs/images/ai-customer-support-dashboard.png`) and replace this note with:
+![AI Customer Support Automation dashboard](docs/images/ai-customer-support-dashboard.png)
+-->
+
 ## Features
 - FastAPI backend with a chat endpoint
 - OpenAI Responses API integration (optional; works in demo mode without a key)
@@ -48,4 +58,4 @@ docker run --env-file .env -p 8000:8000 ai-customer-support
 - "Please connect me to a human"
 
 ## Notes
-This is a demonstrator, not a production customer-support system. Before production use, add authentication, rate limiting, tenant isolation, PII retention controls, observability, real CRM/order integrations and human-agent tooling.
+This is a demonstrator, not a production customer-support system. Before production use, add authentication, rate limiting, tenant isolation, PII retention controls, observability, real CRM/order integrations and security review.
