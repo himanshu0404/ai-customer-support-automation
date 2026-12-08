@@ -7,6 +7,8 @@ A portfolio-ready starter for an AI customer support, sales and lead-generation 
 Try the application: [AI Customer Support Automation](https://ai-customer-support-automation-xccm.onrender.com/#features)
 
 ### Screenshot
+<img width="1706" height="969" alt="image" src="https://github.com/user-attachments/assets/06fc87d1-d919-40ae-aa24-72cc3c40a339" />
+
 
 <!-- Add the provided screenshot to the repository (for example, as `docs/images/ai-customer-support-dashboard.png`) and replace this note with:
 ![AI Customer Support Automation dashboard](docs/images/ai-customer-support-dashboard.png)
