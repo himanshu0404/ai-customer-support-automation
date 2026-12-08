@@ -6,7 +6,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from dotenv import load_dotenv
 from .agent import respond, capture_lead
-from .store import init_db, list_leads
+from .store import init_db
 
 load_dotenv()
 BASE = Path(__file__).resolve().parent
@@ -48,6 +48,3 @@ def create_lead(payload: LeadRequest):
     lead_id = capture_lead(payload.model_dump())
     return {"id": lead_id, "message": "Lead captured successfully."}
 
-@app.get("/api/leads")
-def get_leads():
-    return {"leads": list_leads()}
