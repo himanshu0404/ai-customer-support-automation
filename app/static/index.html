@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acme Assist — AI Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">✦</div><span>acme<span class="muted">assist</span></span></div>
+    <div class="workspace"><div class="avatar">A</div><div><b>Acme Store</b><small>Support workspace</small></div><span class="dots">···</span></div>
+    <div class="nav-label">WORKSPACE</div>
+    <a class="nav active" href="#"><span>▣</span> AI Assistant</a>
+    <a class="nav" href="#features"><span>◷</span> Conversations <em>12</em></a>
+    <a class="nav" href="#lead-form"><span>♧</span> Leads</a>
+    <a class="nav" href="#features"><span>⌘</span> Knowledge base</a>
+    <div class="sidebar-bottom"><div class="online-dot"></div><div><b>AI is online</b><small>Ready to help customers</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">WORKSPACE / AI ASSISTANT</div><h1>Customer assistant</h1></div><div class="top-actions"><span class="status"><i></i> Live</span><button class="icon-btn" title="Settings">⚙</button><div class="profile">HG</div></div></header>
+    <section class="content">
+      <div class="intro"><div><div class="pill">✦ AI-POWERED SUPPORT</div><h2>Good afternoon.<br><span>How can we help?</span></h2><p>Your AI assistant is ready to support customers, answer product questions and capture new opportunities.</p></div><div class="orb"><div class="orb-inner">✦</div></div></div>
+      <div class="metrics" id="features"><div class="metric"><small>ASSISTANT STATUS</small><strong><i class="online-dot"></i> Operational</strong><span>All systems running</span></div><div class="metric"><small>SUPPORTED TOPICS</small><strong>04 <span class="metric-unit">topics</span></strong><span>Shipping, returns, orders, sales</span></div><div class="metric"><small>RESPONSE MODE</small><strong>AI + RAG</strong><span>Knowledge-grounded answers</span></div></div>
+      <div class="chat-card">
+        <div class="chat-head"><div class="bot-avatar">✦</div><div><b>Acme Assist</b><small><i class="online-dot"></i> Typically replies instantly</small></div><button class="reset" id="reset">↻ New conversation</button></div>
+        <div class="messages" id="messages"><div class="day">TODAY</div><div class="message assistant"><div class="mini-avatar">✦</div><div class="bubble"><b>Hi there! 👋</b><p>I'm Acme Assist, your virtual support partner. I can help with orders, shipping, returns, product questions or connect you with our sales team.</p><div class="suggestions"><button>What's your return policy?</button><button>Track my order</button><button>Talk to sales</button></div></div></div></div>
+        <form id="chat-form" class="composer"><input id="message-input" autocomplete="off" placeholder="Ask me anything..." maxlength="2000"><button type="submit" aria-label="Send">↑</button></form><div class="fineprint">AI can make mistakes. Check important information with our support team.</div>
+      </div>
+      <section class="lead-section" id="lead-form"><div><div class="pill">SALES AUTOMATION</div><h3>Turn conversations into opportunities.</h3><p>Capture qualified leads directly from the assistant.</p></div><form id="lead-form-inner"><input name="name" placeholder="Your name" required><input name="email" type="email" placeholder="Work email" required><input name="company" placeholder="Company"><input name="requirement" placeholder="What are you looking for?"><button>Submit lead</button><small id="lead-result"></small></form></section>
+      <footer>ACME ASSIST <span>BUILT WITH FASTAPI + OPENAI</span></footer>
+    </section>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body></html>
